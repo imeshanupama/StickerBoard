@@ -1,0 +1,93 @@
+name: stickerboard
+description: AI-powered custom keyboard for Sri Lanka with Sinhala phonetic typing, stickers, and AI rewriting.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Navigation
+  go_router: ^13.0.0
+  flutter_animate: ^4.5.0
+  shimmer: ^3.0.0
+  cached_network_image: ^3.3.1
+  flutter_staggered_grid_view: ^0.7.0
+  lottie: ^3.1.0
+
+  # Keyboard & Input
+  flutter_keyboard_visibility: ^6.0.0
+  keyboard_actions: ^4.2.0
+
+  # Image handling
+  image_picker: ^1.0.7
+  image: ^4.1.7
+  flutter_image_compress: ^2.1.0
+  path_provider: ^2.1.2
+  path: ^1.9.0
+
+  # HTTP & APIs
+  http: ^1.2.0
+  dio: ^5.4.3
+  dart_openai: ^4.1.0
+
+  # Supabase
+  supabase_flutter: ^2.3.4
+
+  # Storage & Permissions
+  shared_preferences: ^2.2.3
+  flutter_secure_storage: ^9.0.0
+  permission_handler: ^11.3.0
+
+  # Fonts & Icons
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.10+1
+  font_awesome_flutter: ^10.7.0
+
+  # Utilities
+  uuid: ^4.3.3
+  intl: ^0.19.0
+  collection: ^1.18.0
+  equatable: ^2.0.5
+  rxdart: ^0.27.7
+
+  # Emoji Kitchen
+  emoji_picker_flutter: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true
+
+  # assets:
+  #   - assets/images/
+  #   - assets/stickers/
+  #   - assets/icons/
+  #   - assets/animations/
+
+  # fonts: (uncomment after placing TTF files in assets/fonts/)
+  #   - family: NotoSansSinhala
+  #     fonts:
+  #       - asset: assets/fonts/NotoSansSinhala-Regular.ttf
+  #         weight: 400
+  #       - asset: assets/fonts/NotoSansSinhala-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/NotoSansSinhala-Bold.ttf
+  #         weight: 700
+  #   - family: Inter
+  #     fonts:
+  #       - asset: assets/fonts/Inter-Regular.ttf
+  #         weight: 400
+  #       - asset: assets/fonts/Inter-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Inter-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Inter-Bold.ttf
+  #         weight: 700
